@@ -1,0 +1,2 @@
+00:00.0 "Host bridge" "Advanced Micro Devices, Inc. [AMD]" "Renoir/Cezanne Root Complex" -p00 "" ""
+05:00.0 "VGA compatible controller" "Advanced Micro Devices, Inc. [AMD/ATI]" "Cezanne [Radeon Vega Series / Radeon Vega Mobile Series]" -rc8 -p00 "" ""

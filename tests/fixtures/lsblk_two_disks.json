@@ -1,0 +1,8 @@
+{
+   "blockdevices": [
+      {"name": "nvme0n1", "size": "476.9G", "rota": false, "type": "disk", "model": "Example NVMe 512GB"},
+      {"name": "sda", "size": "1.8T", "rota": true, "type": "disk", "model": "Example HDD 2TB"},
+      {"name": "sdb", "size": "931.5G", "rota": false, "type": "disk", "model": "Example SATA SSD 1TB"},
+      {"name": "loop0", "size": "4K", "rota": false, "type": "loop", "model": null}
+   ]
+}

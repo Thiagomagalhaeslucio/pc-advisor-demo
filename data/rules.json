@@ -1,0 +1,199 @@
+[
+  {
+    "id": "cpu_am5_needs_new_board",
+    "applies_to": "cpu",
+    "when": [{"left": "candidate.socket", "op": "eq", "value": "AM5"}],
+    "requires": [{"left": "candidate.socket", "op": "eq", "right": "board.socket"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "O {candidate.name} usa soquete AM5 e não encaixa na {board.name} ({board.socket}). É preciso trocar a placa-mãe por uma AM5.",
+    "suggest": ["msi_mag_b650_tomahawk_wifi"]
+  },
+  {
+    "id": "cpu_am5_needs_ddr5",
+    "applies_to": "cpu",
+    "when": [{"left": "candidate.socket", "op": "eq", "value": "AM5"}],
+    "requires": [{"left": "board.ram_type", "op": "in", "right": "candidate.ram_types"}],
+    "kind": "ram",
+    "severity": "blocker",
+    "message_pt": "O {candidate.name} só funciona com memória DDR5. Sua memória atual é {board.ram_type} e não serve na plataforma nova: compre memória DDR5 junto com a placa.",
+    "suggest": ["ddr5_2x16_6000"]
+  },
+  {
+    "id": "cpu_am4_needs_am4_board",
+    "applies_to": "cpu",
+    "when": [{"left": "candidate.socket", "op": "eq", "value": "AM4"}],
+    "requires": [{"left": "candidate.socket", "op": "eq", "right": "board.socket"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "O {candidate.name} usa soquete AM4 e não encaixa na {board.name} ({board.socket}).",
+    "suggest": ["msi_mag_b550_tomahawk"]
+  },
+  {
+    "id": "cpu_not_in_support_list",
+    "applies_to": "cpu",
+    "when": [{"left": "candidate.socket", "op": "eq", "right": "board.socket"}],
+    "requires": [{"left": "candidate.id", "op": "in", "right": "board.cpu_support"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "O {candidate.name} não está na lista oficial de processadores suportados pela {board.name}."
+  },
+  {
+    "id": "cpu_needs_bios",
+    "applies_to": "cpu",
+    "when": [
+      {"left": "candidate.socket", "op": "eq", "right": "board.socket"},
+      {"left": "candidate.id", "op": "in", "right": "board.cpu_support"}
+    ],
+    "requires": [],
+    "kind": "bios",
+    "severity": "warn",
+    "message_pt": "A {board.name} só reconhece o {candidate.name} a partir da BIOS {min_bios}. Confira sua versão e, se for mais antiga, atualize a BIOS com o processador atual ainda instalado, antes da troca."
+  },
+  {
+    "id": "cpu_support_unverified",
+    "applies_to": "cpu",
+    "when": [
+      {"left": "candidate.socket", "op": "eq", "right": "board.socket"},
+      {"left": "board.cpu_support", "op": "is_null"}
+    ],
+    "requires": [],
+    "kind": "bios",
+    "severity": "info",
+    "message_pt": "A base não tem a lista de suporte da {board.name}. Confira no site do fabricante qual versão de BIOS é necessária para o {candidate.name}."
+  },
+  {
+    "id": "cpu_exceeds_board_tdp",
+    "applies_to": "cpu",
+    "when": [{"left": "candidate.socket", "op": "eq", "right": "board.socket"}],
+    "requires": [{"left": "candidate.tdp_w", "op": "le", "right": "board.max_cpu_tdp_w"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "O {candidate.name} tem TDP de {candidate.tdp_w} W, acima do máximo de {board.max_cpu_tdp_w} W suportado pela {board.name}."
+  },
+  {
+    "id": "cpu_vs_weak_vrm",
+    "applies_to": "cpu",
+    "when": [
+      {"left": "candidate.socket", "op": "eq", "right": "board.socket"},
+      {"left": "board.vrm", "op": "eq", "value": "weak"}
+    ],
+    "requires": [{"left": "candidate.tdp_w", "op": "le", "value": 65}],
+    "kind": "motherboard",
+    "severity": "warn",
+    "message_pt": "A {board.name} tem VRM fraco (poucas fases e sem dissipador). O {candidate.name} ({candidate.tdp_w} W) pode aquecer o VRM e perder desempenho em carga longa; para ele, o ideal é uma placa B550 com VRM melhor.",
+    "suggest": ["msi_mag_b550_tomahawk"]
+  },
+  {
+    "id": "cpu_no_cooler",
+    "applies_to": "cpu",
+    "requires": [{"left": "candidate.cooler_included", "op": "eq", "value": true}],
+    "kind": "cooler",
+    "severity": "info",
+    "message_pt": "O {candidate.name} vem sem cooler na caixa: inclua um cooler compatível com {candidate.socket} no orçamento."
+  },
+  {
+    "id": "ram_type_matches_board",
+    "applies_to": "ram",
+    "requires": [{"left": "candidate.ram_type", "op": "eq", "right": "board.ram_type"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "Esse kit é {candidate.ram_type}, mas a {board.name} só aceita {board.ram_type}."
+  },
+  {
+    "id": "ram_modules_fit_board",
+    "applies_to": "ram",
+    "requires": [{"left": "candidate.modules", "op": "le", "right": "board.ram_slots"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "Esse kit tem {candidate.modules} pentes, mas a {board.name} só tem {board.ram_slots} slots."
+  },
+  {
+    "id": "ram_capacity_fits_board",
+    "applies_to": "ram",
+    "requires": [{"left": "candidate.capacity_gb", "op": "le", "right": "board.max_ram_gb"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "Esse kit tem {candidate.capacity_gb} GB, acima do máximo de {board.max_ram_gb} GB da {board.name}."
+  },
+  {
+    "id": "gpu_psu_headroom",
+    "applies_to": "gpu",
+    "requires": [{"left": "user.psu_watts", "op": "ge", "right": "candidate.min_psu_w"}],
+    "kind": "psu",
+    "severity": "warn",
+    "message_pt": "O fabricante recomenda fonte de pelo menos {candidate.min_psu_w} W para a {candidate.name}; a sua tem {user.psu_watts} W. Troque a fonte junto."
+  },
+  {
+    "id": "gpu_psu_unknown",
+    "applies_to": "gpu",
+    "when": [{"left": "user.psu_watts", "op": "is_null"}],
+    "requires": [],
+    "kind": "psu",
+    "severity": "info",
+    "message_pt": "Não sei a potência da sua fonte. O fabricante recomenda pelo menos {candidate.min_psu_w} W para a {candidate.name}; confira a etiqueta da fonte."
+  },
+  {
+    "id": "storage_pcie_gen_vs_board",
+    "applies_to": "storage",
+    "when": [{"left": "candidate.interface", "op": "eq", "value": "nvme"}],
+    "requires": [{"left": "candidate.pcie_gen", "op": "le", "right": "board.m2_pcie_gen"}],
+    "kind": "motherboard",
+    "severity": "info",
+    "message_pt": "Esse SSD é PCIe {candidate.pcie_gen}, mas o slot M.2 da {board.name} é PCIe {board.m2_pcie_gen}: funciona, porém limitado à velocidade do slot."
+  },
+  {
+    "id": "psu_covers_current_gpu",
+    "applies_to": "psu",
+    "requires": [{"left": "candidate.watts", "op": "ge", "right": "gpu.min_psu_w"}],
+    "kind": "psu",
+    "severity": "warn",
+    "message_pt": "Essa fonte ({candidate.watts} W) fica abaixo dos {gpu.min_psu_w} W recomendados para a sua {gpu.name}."
+  },
+  {
+    "id": "board_ram_type_vs_current",
+    "applies_to": "motherboard",
+    "requires": [{"left": "candidate.ram_type", "op": "eq", "right": "board.ram_type"}],
+    "kind": "ram",
+    "severity": "blocker",
+    "message_pt": "A {candidate.name} usa {candidate.ram_type}; sua memória atual é {board.ram_type} e não serve nela. Inclua memória nova."
+  },
+  {
+    "id": "board_cpu_support_unverified",
+    "applies_to": "motherboard",
+    "when": [{"left": "candidate.cpu_support", "op": "is_null"}],
+    "requires": [],
+    "kind": "bios",
+    "severity": "info",
+    "message_pt": "A base não tem a lista de CPUs/BIOS da {candidate.name}; confira o site do fabricante antes de comprar (a placa pode precisar de atualização de BIOS para reconhecer o seu processador atual)."
+  },
+  {
+    "id": "board_needs_bios_for_current_cpu",
+    "applies_to": "motherboard",
+    "when": [{"left": "cpu.id", "op": "in", "right": "candidate.cpu_support"}],
+    "requires": [],
+    "kind": "bios",
+    "severity": "warn",
+    "message_pt": "A {candidate.name} só reconhece o seu {cpu.name} a partir da BIOS {min_bios}. Confira a versão de BIOS que vem na placa antes de comprar."
+  },
+  {
+    "id": "board_socket_vs_current_cpu_am5",
+    "applies_to": "motherboard",
+    "when": [{"left": "candidate.socket", "op": "eq", "value": "AM5"}],
+    "requires": [{"left": "candidate.socket", "op": "eq", "right": "cpu.socket"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "A {candidate.name} tem soquete AM5 e o seu processador atual ({cpu.name}, {cpu.socket}) não encaixa nela. É preciso trocar o processador junto, por um AM5.",
+    "suggest": ["ryzen_5_7600"]
+  },
+  {
+    "id": "board_socket_vs_current_cpu_am4",
+    "applies_to": "motherboard",
+    "when": [{"left": "candidate.socket", "op": "eq", "value": "AM4"}],
+    "requires": [{"left": "candidate.socket", "op": "eq", "right": "cpu.socket"}],
+    "kind": "motherboard",
+    "severity": "blocker",
+    "message_pt": "A {candidate.name} tem soquete AM4 e o seu processador atual ({cpu.name}, {cpu.socket}) não encaixa nela. É preciso trocar o processador junto, por um AM4.",
+    "suggest": ["ryzen_5_5600"]
+  }
+]

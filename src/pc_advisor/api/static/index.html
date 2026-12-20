@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PC Advisor</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <span class="logo" id="logo" aria-hidden="true"></span>
+    <h1><strong>PC</strong> ADVISOR</h1>
+    <span id="status" class="chip" role="status" hidden></span>
+  </header>
+
+  <nav class="side" aria-label="Peças do seu PC">
+    <p class="label">Peças</p>
+    <div id="tiles" class="navlist"></div>
+    <div class="side-foot">
+      <div id="missing" class="notice" hidden></div>
+    </div>
+  </nav>
+
+  <main class="stage">
+    <div class="head">
+      <div>
+        <h2 id="title">Seu PC</h2>
+        <p id="subtitle" class="sub">Analisando…</p>
+      </div>
+      <button type="submit" form="controls" class="go">Analisar de novo</button>
+    </div>
+
+    <form id="controls" class="filters" aria-label="Filtros">
+      <label class="field">
+        <span>Uso principal</span>
+        <select id="scenario">
+          <option value="gaming">Jogos</option>
+          <option value="work">Trabalho</option>
+          <option value="video_editing">Edição de vídeo</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Potência da fonte (W)</span>
+        <input id="psu-watts" type="number" min="200" max="2000" placeholder="ex.: 550">
+      </label>
+      <label class="field">
+        <span>Orçamento máximo</span>
+        <select id="max-tier">
+          <option value="">Sem limite</option>
+          <option value="$">$ (econômica)</option>
+          <option value="$$">$$ (até intermediária)</option>
+          <option value="$$$">$$$ (até topo)</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Placa de vídeo</span>
+        <select id="gpu-vendor">
+          <option value="">Qualquer marca</option>
+          <option value="amd">AMD</option>
+          <option value="nvidia">NVIDIA</option>
+        </select>
+      </label>
+      <label class="switch">
+        <input id="only-compatible" type="checkbox">
+        <span class="track" aria-hidden="true"></span>
+        <span>Só upgrades que não exigem trocar outras peças</span>
+      </label>
+    </form>
+
+    <div id="bottlenecks" class="bottlenecks" hidden></div>
+    <div class="workspace">
+      <section id="detail" class="detail" aria-live="polite" aria-label="Detalhes da peça"></section>
+      <section class="viewer" aria-label="Seu PC em 3D">
+        <div id="viewer" class="viewer-canvas"></div>
+        <div class="viewer-bar">
+          <span id="viewer-hint">Arraste para girar · clique numa peça</span>
+          <button id="explode" type="button" class="ghost" aria-pressed="false">Separar peças</button>
+        </div>
+        <p class="credits">Modelos 3D de dook, via Poly Pizza: placa de vídeo (CC BY 3.0), memória RAM e SSD (CC0).</p>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

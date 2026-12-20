@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rx_6600",
+    "name": "AMD Radeon RX 6600",
+    "aliases": ["rx 6600"],
+    "perf_score": 48,
+    "price_tier": "$",
+    "tags": ["baseline", "budget", "gaming", "efficient"],
+    "vendor": "amd",
+    "tdp_w": 132,
+    "vram_gb": 8,
+    "min_psu_w": 450
+  },
+  {
+    "id": "rtx_3060_12gb",
+    "name": "NVIDIA GeForce RTX 3060 12 GB",
+    "aliases": ["rtx 3060"],
+    "perf_score": 49,
+    "price_tier": "$",
+    "tags": ["budget", "gaming", "ray_tracing"],
+    "vendor": "nvidia",
+    "tdp_w": 170,
+    "vram_gb": 12,
+    "min_psu_w": 550
+  },
+  {
+    "id": "rx_7600",
+    "name": "AMD Radeon RX 7600",
+    "aliases": ["rx 7600"],
+    "perf_score": 60,
+    "price_tier": "$",
+    "tags": ["budget", "gaming"],
+    "vendor": "amd",
+    "tdp_w": 165,
+    "vram_gb": 8,
+    "min_psu_w": 550
+  },
+  {
+    "id": "rtx_4060",
+    "name": "NVIDIA GeForce RTX 4060",
+    "aliases": ["rtx 4060"],
+    "perf_score": 61,
+    "price_tier": "$$",
+    "tags": ["mainstream", "gaming", "ray_tracing", "efficient"],
+    "vendor": "nvidia",
+    "tdp_w": 115,
+    "vram_gb": 8,
+    "min_psu_w": 550
+  },
+  {
+    "id": "rx_6700_xt",
+    "name": "AMD Radeon RX 6700 XT",
+    "aliases": ["rx 6700 xt"],
+    "perf_score": 71,
+    "price_tier": "$$",
+    "tags": ["mainstream", "gaming"],
+    "vendor": "amd",
+    "tdp_w": 230,
+    "vram_gb": 12,
+    "min_psu_w": 650
+  },
+  {
+    "id": "rx_7700_xt",
+    "name": "AMD Radeon RX 7700 XT",
+    "aliases": ["rx 7700 xt"],
+    "perf_score": 86,
+    "price_tier": "$$",
+    "tags": ["mainstream", "gaming", "longevity"],
+    "vendor": "amd",
+    "tdp_w": 245,
+    "vram_gb": 12,
+    "min_psu_w": 700
+  },
+  {
+    "id": "rtx_4070",
+    "name": "NVIDIA GeForce RTX 4070",
+    "aliases": ["rtx 4070"],
+    "perf_score": 95,
+    "price_tier": "$$$",
+    "tags": ["high_end", "gaming", "ray_tracing", "longevity", "efficient"],
+    "vendor": "nvidia",
+    "tdp_w": 200,
+    "vram_gb": 12,
+    "min_psu_w": 650
+  },
+  {
+    "id": "rx_7800_xt",
+    "name": "AMD Radeon RX 7800 XT",
+    "aliases": ["rx 7800 xt"],
+    "perf_score": 100,
+    "price_tier": "$$$",
+    "tags": ["high_end", "gaming", "longevity"],
+    "vendor": "amd",
+    "tdp_w": 263,
+    "vram_gb": 16,
+    "min_psu_w": 700
+  }
+]

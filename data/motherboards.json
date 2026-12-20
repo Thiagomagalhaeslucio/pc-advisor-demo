@@ -1,0 +1,60 @@
+[
+  {
+    "id": "asrock_b450m_hdv_r40",
+    "name": "ASRock B450M-HDV R4.0",
+    "aliases": ["b450m-hdv r4.0"],
+    "perf_score": 30,
+    "price_tier": "$",
+    "tags": ["baseline", "budget"],
+    "socket": "AM4",
+    "chipset": "B450",
+    "vrm": "weak",
+    "ram_type": "DDR4",
+    "ram_slots": 2,
+    "max_ram_gb": 64,
+    "max_cpu_tdp_w": 105,
+    "m2_pcie_gen": 3,
+    "cpu_support": {
+      "ryzen_5_5500": "P4.90",
+      "ryzen_5_5600": "P4.90",
+      "ryzen_5_5600x": "P4.10",
+      "ryzen_7_5700x": "P4.90",
+      "ryzen_7_5700x3d": "P10.01",
+      "ryzen_7_5800x3d": "P4.90"
+    }
+  },
+  {
+    "id": "msi_mag_b550_tomahawk",
+    "name": "MSI MAG B550 TOMAHAWK",
+    "aliases": ["b550 tomahawk"],
+    "perf_score": 65,
+    "price_tier": "$$",
+    "tags": ["mainstream", "gaming", "productivity"],
+    "socket": "AM4",
+    "chipset": "B550",
+    "vrm": "strong",
+    "ram_type": "DDR4",
+    "ram_slots": 4,
+    "max_ram_gb": 128,
+    "max_cpu_tdp_w": null,
+    "m2_pcie_gen": 4,
+    "cpu_support": null
+  },
+  {
+    "id": "msi_mag_b650_tomahawk_wifi",
+    "name": "MSI MAG B650 TOMAHAWK WIFI",
+    "aliases": ["b650 tomahawk"],
+    "perf_score": 85,
+    "price_tier": "$$$",
+    "tags": ["mainstream", "gaming", "productivity", "longevity"],
+    "socket": "AM5",
+    "chipset": "B650",
+    "vrm": "strong",
+    "ram_type": "DDR5",
+    "ram_slots": 4,
+    "max_ram_gb": 192,
+    "max_cpu_tdp_w": null,
+    "m2_pcie_gen": 4,
+    "cpu_support": null
+  }
+]

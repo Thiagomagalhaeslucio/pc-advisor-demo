@@ -1,0 +1,12 @@
+{
+   "blockdevices": [
+      {
+         "name": "nvme0n1",
+         "size": "953.9G",
+         "rota": false,
+         "type": "disk",
+         "model": "Lexar SSD NM620 1TB",
+         "rm": false
+      }
+   ]
+}

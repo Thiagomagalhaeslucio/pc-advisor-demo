@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ddr4_2x8_3200",
+    "name": "Kit DDR4 16 GB (2x8 GB) 3200 MT/s",
+    "perf_score": 40,
+    "price_tier": "$",
+    "tags": ["baseline", "budget"],
+    "ram_type": "DDR4",
+    "capacity_gb": 16,
+    "modules": 2,
+    "speed_mts": 3200
+  },
+  {
+    "id": "ddr4_2x16_3200",
+    "name": "Kit DDR4 32 GB (2x16 GB) 3200 MT/s",
+    "perf_score": 60,
+    "price_tier": "$",
+    "tags": ["budget", "gaming", "productivity"],
+    "ram_type": "DDR4",
+    "capacity_gb": 32,
+    "modules": 2,
+    "speed_mts": 3200
+  },
+  {
+    "id": "ddr4_2x16_3600",
+    "name": "Kit DDR4 32 GB (2x16 GB) 3600 MT/s",
+    "perf_score": 65,
+    "price_tier": "$$",
+    "tags": ["mainstream", "gaming", "productivity"],
+    "ram_type": "DDR4",
+    "capacity_gb": 32,
+    "modules": 2,
+    "speed_mts": 3600
+  },
+  {
+    "id": "ddr4_2x32_3200",
+    "name": "Kit DDR4 64 GB (2x32 GB) 3200 MT/s",
+    "perf_score": 75,
+    "price_tier": "$$$",
+    "tags": ["productivity", "longevity"],
+    "ram_type": "DDR4",
+    "capacity_gb": 64,
+    "modules": 2,
+    "speed_mts": 3200
+  },
+  {
+    "id": "ddr5_2x16_6000",
+    "name": "Kit DDR5 32 GB (2x16 GB) 6000 MT/s",
+    "perf_score": 80,
+    "price_tier": "$$",
+    "tags": ["mainstream", "gaming", "longevity"],
+    "ram_type": "DDR5",
+    "capacity_gb": 32,
+    "modules": 2,
+    "speed_mts": 6000
+  },
+  {
+    "id": "ddr5_2x32_6000",
+    "name": "Kit DDR5 64 GB (2x32 GB) 6000 MT/s",
+    "perf_score": 95,
+    "price_tier": "$$$",
+    "tags": ["high_end", "productivity", "longevity"],
+    "ram_type": "DDR5",
+    "capacity_gb": 64,
+    "modules": 2,
+    "speed_mts": 6000
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "lexar_nm620_1tb",
+    "name": "Lexar NM620 1 TB (NVMe PCIe 3.0 x4)",
+    "aliases": ["nm620", "lexar ssd nm620 1tb"],
+    "perf_score": 50,
+    "price_tier": "$",
+    "tags": ["baseline", "budget"],
+    "interface": "nvme",
+    "pcie_gen": 3,
+    "capacity_gb": 1000
+  },
+  {
+    "id": "sata_ssd_1tb",
+    "name": "SSD SATA 1 TB (genérico)",
+    "perf_score": 30,
+    "price_tier": "$",
+    "tags": ["budget"],
+    "interface": "sata",
+    "pcie_gen": null,
+    "capacity_gb": 1000
+  },
+  {
+    "id": "nvme_gen3_2tb",
+    "name": "SSD NVMe PCIe 3.0 2 TB (genérico)",
+    "perf_score": 60,
+    "price_tier": "$$",
+    "tags": ["budget", "productivity"],
+    "interface": "nvme",
+    "pcie_gen": 3,
+    "capacity_gb": 2000
+  },
+  {
+    "id": "nvme_gen4_1tb",
+    "name": "SSD NVMe PCIe 4.0 1 TB (genérico)",
+    "perf_score": 65,
+    "price_tier": "$$",
+    "tags": ["mainstream", "gaming"],
+    "interface": "nvme",
+    "pcie_gen": 4,
+    "capacity_gb": 1000
+  },
+  {
+    "id": "nvme_gen4_2tb",
+    "name": "SSD NVMe PCIe 4.0 2 TB (genérico)",
+    "perf_score": 80,
+    "price_tier": "$$",
+    "tags": ["mainstream", "gaming", "productivity", "longevity"],
+    "interface": "nvme",
+    "pcie_gen": 4,
+    "capacity_gb": 2000
+  },
+  {
+    "id": "nvme_gen4_4tb",
+    "name": "SSD NVMe PCIe 4.0 4 TB (genérico)",
+    "perf_score": 95,
+    "price_tier": "$$$",
+    "tags": ["high_end", "productivity", "longevity"],
+    "interface": "nvme",
+    "pcie_gen": 4,
+    "capacity_gb": 4000
+  }
+]

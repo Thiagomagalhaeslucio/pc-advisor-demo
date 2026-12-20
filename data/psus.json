@@ -1,0 +1,47 @@
+[
+  {
+    "id": "psu_450w_bronze",
+    "name": "Fonte 450 W 80 Plus Bronze (genérica)",
+    "perf_score": 40,
+    "price_tier": "$",
+    "tags": ["budget"],
+    "watts": 450,
+    "efficiency": "80+ Bronze"
+  },
+  {
+    "id": "psu_550w_bronze",
+    "name": "Fonte 550 W 80 Plus Bronze (genérica)",
+    "perf_score": 55,
+    "price_tier": "$",
+    "tags": ["budget"],
+    "watts": 550,
+    "efficiency": "80+ Bronze"
+  },
+  {
+    "id": "psu_650w_gold",
+    "name": "Fonte 650 W 80 Plus Gold (genérica)",
+    "perf_score": 70,
+    "price_tier": "$$",
+    "tags": ["mainstream", "efficient"],
+    "watts": 650,
+    "efficiency": "80+ Gold"
+  },
+  {
+    "id": "psu_750w_gold",
+    "name": "Fonte 750 W 80 Plus Gold (genérica)",
+    "perf_score": 85,
+    "price_tier": "$$",
+    "tags": ["mainstream", "efficient", "longevity"],
+    "watts": 750,
+    "efficiency": "80+ Gold"
+  },
+  {
+    "id": "psu_850w_gold",
+    "name": "Fonte 850 W 80 Plus Gold (genérica)",
+    "perf_score": 95,
+    "price_tier": "$$$",
+    "tags": ["high_end", "efficient", "longevity"],
+    "watts": 850,
+    "efficiency": "80+ Gold"
+  }
+]

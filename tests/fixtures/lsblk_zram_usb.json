@@ -1,0 +1,8 @@
+{
+   "blockdevices": [
+      {"name": "zram0", "size": "7.5G", "rota": false, "type": "disk", "model": null, "rm": false},
+      {"name": "sdb", "size": "28.7G", "rota": false, "type": "disk", "model": "Example USB Stick", "rm": true},
+      {"name": "mmcblk0", "size": "59.5G", "rota": false, "type": "disk", "model": null, "rm": "1"},
+      {"name": "nvme0n1", "size": "953.9G", "rota": false, "type": "disk", "model": "Lexar SSD NM620 1TB", "rm": false}
+   ]
+}
